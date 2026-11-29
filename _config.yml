@@ -130,6 +130,7 @@ exclude:
   - CHANGELOG
   - Capfile
   - Gemfile
+  - wrangler.jsonc
   - Gruntfile.js
   - LICENSE
   - README
