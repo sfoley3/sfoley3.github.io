@@ -8,8 +8,6 @@
   --hover: #b4b4b4;
   --link: #4f8dff;
   --link-hover: #89b2ff;
-  --pdf: #ff4d4d;
-  --pdf-hover: #ff8c8c;
   color-scheme: dark;
 }
 
@@ -23,8 +21,6 @@
   --hover: #666666;
   --link: #1a5fd6;
   --link-hover: #0f3f94;
-  --pdf: #c91d1d;
-  --pdf-hover: #8f1212;
   color-scheme: light;
 }
 
@@ -143,6 +139,7 @@ body {
 .content .social-links {
   display: flex;
   flex-direction: column;
+  align-items: center;
   gap: 14px;
   list-style: none;
   margin: 1.2rem 0 0;
@@ -202,22 +199,6 @@ body {
 .page-sean-foley article.content a:hover,
 .page-food article.content a:hover {
   color: var(--link-hover);
-}
-
-.page-papers .paper-title {
-  color: var(--link);
-}
-
-.page-papers article.content a[href*="arxiv.org/pdf"],
-.page-papers article.content a[href$=".pdf"],
-.page-papers article.content a[href*="cdr.lib.unc.edu/concern/dissertations"] {
-  color: var(--pdf);
-}
-
-.page-papers article.content a[href*="arxiv.org/pdf"]:hover,
-.page-papers article.content a[href$=".pdf"]:hover,
-.page-papers article.content a[href*="cdr.lib.unc.edu/concern/dissertations"]:hover {
-  color: var(--pdf-hover);
 }
 
 @media (max-width: 640px) {
