@@ -11,6 +11,9 @@
         if (savedTheme) document.documentElement.setAttribute('data-theme', savedTheme);
       } catch (e) {}
     </script>
+    <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="any">
+    <link rel="icon" href="{{ '/favicon.svg' | relative_url }}" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
     <link rel="stylesheet" href="{{ '/assets/css/minimal-black.css' | relative_url }}">
   </head>
   <body class="page-{{ page.title | default: 'page' | slugify }}">
